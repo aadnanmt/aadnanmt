@@ -21,10 +21,10 @@ static. Stay simple for now, use or mix it with other tools if needed._
 $ aadnanmt-stats --languages
 ----------------------------------
 JavaScript [███████░░░░░░░░░░░░░] 34.8%
-CSS        [█████░░░░░░░░░░░░░░░] 24.2%
-Shell      [███░░░░░░░░░░░░░░░░░] 13.7%
-Astro      [██░░░░░░░░░░░░░░░░░░] 8.0%
-SCSS       [██░░░░░░░░░░░░░░░░░░] 7.8%
+CSS        [█████░░░░░░░░░░░░░░░] 24.3%
+Shell      [███░░░░░░░░░░░░░░░░░] 13.8%
+Astro      [██░░░░░░░░░░░░░░░░░░] 7.9%
+SCSS       [██░░░░░░░░░░░░░░░░░░] 7.9%
 HTML       [█░░░░░░░░░░░░░░░░░░░] 6.7%
 TypeScript [█░░░░░░░░░░░░░░░░░░░] 4.7%
 ----------------------------------
@@ -35,11 +35,11 @@ Saturday  [██░░░░░░░░░░░░░] 5 commits
 Sunday    [████░░░░░░░░░░░] 8 commits
 Monday    [███████████████] 31 commits
 Tuesday   [███████████░░░░] 22 commits
-Wednesday [░░░░░░░░░░░░░░░] 1 commits
-Thursday  [██░░░░░░░░░░░░░] 4 commits
+Wednesday [█░░░░░░░░░░░░░░] 3 commits
+Thursday  [█████░░░░░░░░░░] 10 commits
 Friday    [░░░░░░░░░░░░░░░] 0 commits
 
-Total: 3,834 commits in last year
+Total: 3,842 commits in last year
 ----------------------------------
 ```
 
