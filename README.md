@@ -5,7 +5,7 @@
 _I build small, fast, static-first tools and run them on the edge. If it can be static, it ships
 static. Stay simple for now, use or mix it with other tools if needed._
 
-**Now:** i drowning again, i messed it up again, exhausted again
+**Now:** accepting my limits and managing low power survival mode
 
 ### Current Stack [ █_▀ ]
 
@@ -20,26 +20,26 @@ static. Stay simple for now, use or mix it with other tools if needed._
 ```bash
 $ aadnanmt-stats --languages
 ----------------------------------
-JavaScript [███████░░░░░░░░░░░░░] 33.3%
+JavaScript [███████░░░░░░░░░░░░░] 33.8%
 CSS        [█████░░░░░░░░░░░░░░░] 23.2%
 Shell      [███░░░░░░░░░░░░░░░░░] 17.4%
 Astro      [██░░░░░░░░░░░░░░░░░░] 7.6%
 SCSS       [██░░░░░░░░░░░░░░░░░░] 7.5%
 HTML       [█░░░░░░░░░░░░░░░░░░░] 6.4%
-TypeScript [█░░░░░░░░░░░░░░░░░░░] 4.5%
+TypeScript [█░░░░░░░░░░░░░░░░░░░] 4.2%
 ----------------------------------
 
 $ aadnanmt-stats --commit
 ----------------------------------
-Friday    [███████████░░░░] 14 commits
 Saturday  [███████░░░░░░░░] 9 commits
 Sunday    [███████████████] 19 commits
 Monday    [███████░░░░░░░░] 9 commits
 Tuesday   [██████░░░░░░░░░] 7 commits
-Wednesday [████████░░░░░░░] 10 commits
-Thursday  [░░░░░░░░░░░░░░░] 0 commits
+Wednesday [█████████░░░░░░] 11 commits
+Thursday  [█████████████░░] 16 commits
+Friday    [░░░░░░░░░░░░░░░] 0 commits
 
-Total: 3,910 commits in last year
+Total: 3,927 commits in last year
 ----------------------------------
 ```
 
