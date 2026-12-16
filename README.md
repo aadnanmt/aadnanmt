@@ -21,7 +21,7 @@ static. Stay simple for now, use or mix it with other tools if needed._
 $ aadnanmt-stats --languages
 ----------------------------------
 JavaScript [███████░░░░░░░░░░░░░] 33.8%
-CSS        [█████░░░░░░░░░░░░░░░] 23.1%
+CSS        [█████░░░░░░░░░░░░░░░] 23.2%
 Shell      [███░░░░░░░░░░░░░░░░░] 17.4%
 Astro      [██░░░░░░░░░░░░░░░░░░] 7.6%
 SCSS       [█░░░░░░░░░░░░░░░░░░░] 7.5%
@@ -31,15 +31,15 @@ TypeScript [█░░░░░░░░░░░░░░░░░░░] 4.2%
 
 $ aadnanmt-stats --commit
 ----------------------------------
-Thursday  [███████████████] 17 commits
-Friday    [████████░░░░░░░] 9 commits
-Saturday  [████████░░░░░░░] 9 commits
+Friday    [█████████░░░░░░] 9 commits
+Saturday  [█████████░░░░░░] 9 commits
 Sunday    [████░░░░░░░░░░░] 4 commits
 Monday    [███░░░░░░░░░░░░] 3 commits
-Tuesday   [█████████████░░] 15 commits
-Wednesday [████░░░░░░░░░░░] 5 commits
+Tuesday   [███████████████] 15 commits
+Wednesday [███████████░░░░] 11 commits
+Thursday  [░░░░░░░░░░░░░░░] 0 commits
 
-Total: 3,973 commits in last year
+Total: 3,979 commits in last year
 ----------------------------------
 ```
 
