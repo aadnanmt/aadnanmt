@@ -24,22 +24,22 @@ JavaScript [███████░░░░░░░░░░░░░] 33.8%
 CSS        [█████░░░░░░░░░░░░░░░] 23.2%
 Shell      [███░░░░░░░░░░░░░░░░░] 17.4%
 Astro      [██░░░░░░░░░░░░░░░░░░] 7.6%
-SCSS       [██░░░░░░░░░░░░░░░░░░] 7.5%
+SCSS       [█░░░░░░░░░░░░░░░░░░░] 7.5%
 HTML       [█░░░░░░░░░░░░░░░░░░░] 6.4%
 TypeScript [█░░░░░░░░░░░░░░░░░░░] 4.2%
 ----------------------------------
 
 $ aadnanmt-stats --commit
 ----------------------------------
-Wednesday [██████████░░░░░] 11 commits
 Thursday  [███████████████] 17 commits
 Friday    [████████░░░░░░░] 9 commits
 Saturday  [████████░░░░░░░] 9 commits
 Sunday    [████░░░░░░░░░░░] 4 commits
-Monday    [█░░░░░░░░░░░░░░] 1 commits
-Tuesday   [░░░░░░░░░░░░░░░] 0 commits
+Monday    [███░░░░░░░░░░░░] 3 commits
+Tuesday   [█████████████░░] 15 commits
+Wednesday [░░░░░░░░░░░░░░░] 0 commits
 
-Total: 3,951 commits in last year
+Total: 3,968 commits in last year
 ----------------------------------
 ```
 
