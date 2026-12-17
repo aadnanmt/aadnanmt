@@ -20,10 +20,10 @@ static. Stay simple for now, use or mix it with other tools if needed._
 ```bash
 $ aadnanmt-stats --languages
 ----------------------------------
-JavaScript [███████░░░░░░░░░░░░░] 33.8%
-CSS        [█████░░░░░░░░░░░░░░░] 23.2%
-Shell      [███░░░░░░░░░░░░░░░░░] 17.4%
-Astro      [██░░░░░░░░░░░░░░░░░░] 7.6%
+JavaScript [███████░░░░░░░░░░░░░] 33.9%
+CSS        [█████░░░░░░░░░░░░░░░] 23.1%
+Shell      [███░░░░░░░░░░░░░░░░░] 17.3%
+Astro      [██░░░░░░░░░░░░░░░░░░] 7.5%
 SCSS       [█░░░░░░░░░░░░░░░░░░░] 7.5%
 HTML       [█░░░░░░░░░░░░░░░░░░░] 6.4%
 TypeScript [█░░░░░░░░░░░░░░░░░░░] 4.2%
@@ -31,15 +31,15 @@ TypeScript [█░░░░░░░░░░░░░░░░░░░] 4.2%
 
 $ aadnanmt-stats --commit
 ----------------------------------
-Friday    [█████████░░░░░░] 9 commits
 Saturday  [█████████░░░░░░] 9 commits
 Sunday    [████░░░░░░░░░░░] 4 commits
 Monday    [███░░░░░░░░░░░░] 3 commits
 Tuesday   [███████████████] 15 commits
 Wednesday [████████████░░░] 12 commits
-Thursday  [░░░░░░░░░░░░░░░] 0 commits
+Thursday  [██░░░░░░░░░░░░░] 2 commits
+Friday    [░░░░░░░░░░░░░░░] 0 commits
 
-Total: 3,980 commits in last year
+Total: 3,982 commits in last year
 ----------------------------------
 ```
 
