@@ -36,10 +36,10 @@ Sunday    [████░░░░░░░░░░░] 4 commits
 Monday    [███░░░░░░░░░░░░] 3 commits
 Tuesday   [███████████████] 15 commits
 Wednesday [████████████░░░] 12 commits
-Thursday  [██░░░░░░░░░░░░░] 2 commits
+Thursday  [███░░░░░░░░░░░░] 3 commits
 Friday    [░░░░░░░░░░░░░░░] 0 commits
 
-Total: 3,982 commits in last year
+Total: 3,983 commits in last year
 ----------------------------------
 ```
 
