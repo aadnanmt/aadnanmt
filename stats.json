@@ -1,19 +1,19 @@
 {
-  "updatedAt": "2026-12-19T10:47:47.282Z",
-  "totalCommits": 3985,
+  "updatedAt": "2026-12-19T20:16:38.629Z",
+  "totalCommits": 4102,
   "totalFollowers": 89,
-  "streak": 258,
-  "repoCount": 43,
-  "totalDiskUsage": 282723,
+  "streak": 260,
+  "repoCount": 40,
+  "totalDiskUsage": 282691,
   "mainLicense": "MIT",
   "languages": [
     {
       "name": "JavaScript",
-      "percentage": "33.9"
+      "percentage": "33.7"
     },
     {
       "name": "CSS",
-      "percentage": "23.1"
+      "percentage": "23.8"
     },
     {
       "name": "Shell",
@@ -25,7 +25,7 @@
     },
     {
       "name": "SCSS",
-      "percentage": "7.5"
+      "percentage": "7.4"
     },
     {
       "name": "HTML",
@@ -33,7 +33,7 @@
     },
     {
       "name": "TypeScript",
-      "percentage": "4.2"
+      "percentage": "3.9"
     }
   ]
 }
