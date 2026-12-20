@@ -27,26 +27,26 @@ static. Stay simple for now, use or mix it with other tools if needed._
 ```bash
 $ aadnanmt-stats --languages
 ----------------------------------
-JavaScript [███████░░░░░░░░░░░░░] 34.1%
+JavaScript [███████░░░░░░░░░░░░░] 34.0%
 CSS        [█████░░░░░░░░░░░░░░░] 23.8%
 Shell      [███░░░░░░░░░░░░░░░░░] 17.3%
 SCSS       [█░░░░░░░░░░░░░░░░░░░] 7.5%
 Astro      [█░░░░░░░░░░░░░░░░░░░] 7.2%
 HTML       [█░░░░░░░░░░░░░░░░░░░] 6.4%
-TypeScript [█░░░░░░░░░░░░░░░░░░░] 3.8%
+TypeScript [█░░░░░░░░░░░░░░░░░░░] 3.9%
 ----------------------------------
 
 $ aadnanmt-stats --commit
 ----------------------------------
-Monday    [██░░░░░░░░░░░░░] 3 commits
 Tuesday   [████████░░░░░░░] 15 commits
 Wednesday [████████░░░░░░░] 15 commits
 Thursday  [██░░░░░░░░░░░░░] 3 commits
 Friday    [██░░░░░░░░░░░░░] 4 commits
 Saturday  [███████████████] 30 commits
-Sunday    [████████░░░░░░░] 15 commits
+Sunday    [████████░░░░░░░] 16 commits
+Monday    [█░░░░░░░░░░░░░░] 1 commits
 
-Total: 4,137 contributions in last year
+Total: 4,139 contributions in last year
 ----------------------------------
 ```
 
