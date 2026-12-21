@@ -17,8 +17,6 @@ static. Stay simple for now, use or mix it with other tools if needed._
 
 - The **[garden.bynan.dev](https://github.com/aadnanmt/garden.bynan.dev)** is built with **Astro**
   and was last updated on 19 Nov 2026.
-- The **[cdn](https://github.com/nanoolabs/cdn)** is built with **JavaScript** and was last updated
-  on 20 Des 2026.
 - The **[packages](https://github.com/nanoolabs/packages)** is built with **CSS** and was last
   updated on 20 Des 2026.
 
@@ -27,12 +25,12 @@ static. Stay simple for now, use or mix it with other tools if needed._
 ```bash
 $ aadnanmt-stats --languages
 ----------------------------------
-JavaScript [███████░░░░░░░░░░░░░] 34.0%
-CSS        [█████░░░░░░░░░░░░░░░] 23.8%
-Shell      [███░░░░░░░░░░░░░░░░░] 17.3%
-SCSS       [█░░░░░░░░░░░░░░░░░░░] 7.5%
-Astro      [█░░░░░░░░░░░░░░░░░░░] 7.2%
-HTML       [█░░░░░░░░░░░░░░░░░░░] 6.4%
+JavaScript [███████░░░░░░░░░░░░░] 33.2%
+CSS        [█████░░░░░░░░░░░░░░░] 23.9%
+Shell      [████░░░░░░░░░░░░░░░░] 17.6%
+SCSS       [██░░░░░░░░░░░░░░░░░░] 7.6%
+Astro      [█░░░░░░░░░░░░░░░░░░░] 7.3%
+HTML       [█░░░░░░░░░░░░░░░░░░░] 6.5%
 TypeScript [█░░░░░░░░░░░░░░░░░░░] 3.9%
 ----------------------------------
 
@@ -43,10 +41,10 @@ Wednesday [████████░░░░░░░] 15 commits
 Thursday  [██░░░░░░░░░░░░░] 3 commits
 Friday    [██░░░░░░░░░░░░░] 4 commits
 Saturday  [███████████████] 30 commits
-Sunday    [████████░░░░░░░] 16 commits
-Monday    [█░░░░░░░░░░░░░░] 1 commits
+Sunday    [█████████░░░░░░] 17 commits
+Monday    [███████░░░░░░░░] 14 commits
 
-Total: 4,139 contributions in last year
+Total: 4,153 contributions in last year
 ----------------------------------
 ```
 

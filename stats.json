@@ -1,35 +1,35 @@
 {
-  "updatedAt": "2026-12-20T20:34:50.636Z",
-  "totalCommits": 4139,
-  "totalFollowers": 93,
+  "updatedAt": "2026-12-21T08:41:58.521Z",
+  "totalCommits": 4153,
+  "totalFollowers": 100,
   "streak": 261,
-  "repoCount": 37,
-  "totalDiskUsage": 281877,
+  "repoCount": 36,
+  "totalDiskUsage": 281639,
   "mainLicense": "MIT",
   "languages": [
     {
       "name": "JavaScript",
-      "percentage": "34.0"
+      "percentage": "33.2"
     },
     {
       "name": "CSS",
-      "percentage": "23.8"
+      "percentage": "23.9"
     },
     {
       "name": "Shell",
-      "percentage": "17.3"
+      "percentage": "17.6"
     },
     {
       "name": "SCSS",
-      "percentage": "7.5"
+      "percentage": "7.6"
     },
     {
       "name": "Astro",
-      "percentage": "7.2"
+      "percentage": "7.3"
     },
     {
       "name": "HTML",
-      "percentage": "6.4"
+      "percentage": "6.5"
     },
     {
       "name": "TypeScript",
