@@ -41,10 +41,10 @@ Thursday  [██░░░░░░░░░░░░░] 3 commits
 Friday    [██░░░░░░░░░░░░░] 4 commits
 Saturday  [███████████████] 30 commits
 Sunday    [█████████░░░░░░] 17 commits
-Monday    [████████░░░░░░░] 16 commits
+Monday    [█████████░░░░░░] 17 commits
 Tuesday   [░░░░░░░░░░░░░░░] 0 commits
 
-Total: 4,155 contributions in last year
+Total: 4,072 contributions in last year
 ----------------------------------
 ```
 
