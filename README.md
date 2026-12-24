@@ -19,18 +19,20 @@ static. Stay simple for now, use or mix it with other tools if needed._
   and was last updated on 19 Nov 2026.
 - The **[packages](https://github.com/nanoolabs/packages)** is built with **CSS** and was last
   updated on 20 Des 2026.
+- The **[cdn](https://github.com/nanoolabs/cdn)** is built with **JavaScript** and was last updated
+  on 24 Des 2026.
 
 ### Dev activity [ ■_■ ]
 
 ```bash
 $ aadnanmt-stats --languages
 ----------------------------------
-JavaScript [███████░░░░░░░░░░░░░] 33.2%
-CSS        [█████░░░░░░░░░░░░░░░] 23.9%
-Shell      [████░░░░░░░░░░░░░░░░] 17.6%
-SCSS       [██░░░░░░░░░░░░░░░░░░] 7.6%
-Astro      [█░░░░░░░░░░░░░░░░░░░] 7.3%
-HTML       [█░░░░░░░░░░░░░░░░░░░] 6.5%
+JavaScript [███████░░░░░░░░░░░░░] 34.0%
+CSS        [█████░░░░░░░░░░░░░░░] 23.7%
+Shell      [███░░░░░░░░░░░░░░░░░] 17.4%
+SCSS       [█░░░░░░░░░░░░░░░░░░░] 7.5%
+Astro      [█░░░░░░░░░░░░░░░░░░░] 7.2%
+HTML       [█░░░░░░░░░░░░░░░░░░░] 6.4%
 TypeScript [█░░░░░░░░░░░░░░░░░░░] 3.9%
 ----------------------------------
 
@@ -42,9 +44,9 @@ Sunday    [█████████░░░░░░] 17 commits
 Monday    [█████████░░░░░░] 17 commits
 Tuesday   [█░░░░░░░░░░░░░░] 2 commits
 Wednesday [███░░░░░░░░░░░░] 5 commits
-Thursday  [░░░░░░░░░░░░░░░] 0 commits
+Thursday  [█████░░░░░░░░░░] 10 commits
 
-Total: 4,079 contributions in last year
+Total: 4,089 contributions in last year
 ----------------------------------
 ```
 
