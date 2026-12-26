@@ -15,8 +15,6 @@ static. Stay simple for now, use or mix it with other tools if needed._
 
 ### Featured projects [ ^■^ ]
 
-- The **[garden.bynan.dev](https://github.com/aadnanmt/garden.bynan.dev)** is built with **Astro**
-  and was last updated on 19 Nov 2026.
 - The **[packages](https://github.com/nanoolabs/packages)** is built with **CSS** and was last
   updated on 20 Des 2026.
 - The **[cdn](https://github.com/nanoolabs/cdn)** is built with **JavaScript** and was last updated
@@ -38,15 +36,15 @@ TypeScript [█░░░░░░░░░░░░░░░░░░░] 3.9%
 
 $ aadnanmt-stats --commit
 ----------------------------------
-Sunday    [███████████████] 17 commits
 Monday    [███████████████] 17 commits
 Tuesday   [██░░░░░░░░░░░░░] 2 commits
 Wednesday [████░░░░░░░░░░░] 5 commits
 Thursday  [███████████░░░░] 13 commits
 Friday    [████░░░░░░░░░░░] 4 commits
-Saturday  [██████░░░░░░░░░] 7 commits
+Saturday  [███████░░░░░░░░] 8 commits
+Sunday    [░░░░░░░░░░░░░░░] 0 commits
 
-Total: 4,103 contributions in last year
+Total: 4,104 contributions in last year
 ----------------------------------
 ```
 
