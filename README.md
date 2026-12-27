@@ -15,6 +15,8 @@ static. Stay simple for now, use or mix it with other tools if needed._
 
 ### Featured projects [ ^■^ ]
 
+- The **[garden](https://github.com/aadnanmt/garden)** is built with **Astro** and was last updated
+  on 27 Des 2026.
 - The **[packages](https://github.com/nanoolabs/packages)** is built with **CSS** and was last
   updated on 20 Des 2026.
 - The **[cdn](https://github.com/nanoolabs/cdn)** is built with **JavaScript** and was last updated
@@ -25,9 +27,9 @@ static. Stay simple for now, use or mix it with other tools if needed._
 ```bash
 $ aadnanmt-stats --languages
 ----------------------------------
-JavaScript [███████░░░░░░░░░░░░░] 34.0%
-CSS        [█████░░░░░░░░░░░░░░░] 23.6%
-Shell      [███░░░░░░░░░░░░░░░░░] 17.3%
+JavaScript [███████░░░░░░░░░░░░░] 33.9%
+CSS        [█████░░░░░░░░░░░░░░░] 23.7%
+Shell      [███░░░░░░░░░░░░░░░░░] 17.4%
 SCSS       [█░░░░░░░░░░░░░░░░░░░] 7.5%
 Astro      [█░░░░░░░░░░░░░░░░░░░] 7.3%
 HTML       [█░░░░░░░░░░░░░░░░░░░] 6.4%
@@ -41,10 +43,10 @@ Tuesday   [██░░░░░░░░░░░░░] 2 commits
 Wednesday [████░░░░░░░░░░░] 5 commits
 Thursday  [███████████░░░░] 13 commits
 Friday    [████░░░░░░░░░░░] 4 commits
-Saturday  [███████░░░░░░░░] 8 commits
-Sunday    [░░░░░░░░░░░░░░░] 0 commits
+Saturday  [████████░░░░░░░] 9 commits
+Sunday    [██████░░░░░░░░░] 7 commits
 
-Total: 4,104 contributions in last year
+Total: 4,112 contributions in last year
 ----------------------------------
 ```
 
