@@ -38,15 +38,15 @@ TypeScript [█░░░░░░░░░░░░░░░░░░░] 3.9%
 
 $ aadnanmt-stats --commit
 ----------------------------------
-Tuesday   [██░░░░░░░░░░░░░] 2 commits
-Wednesday [██████░░░░░░░░░] 5 commits
-Thursday  [███████████████] 13 commits
-Friday    [█████░░░░░░░░░░] 4 commits
-Saturday  [██████████░░░░░] 9 commits
-Sunday    [███████████████] 13 commits
-Monday    [███████████████] 13 commits
+Wednesday [█████░░░░░░░░░░] 5 commits
+Thursday  [█████████████░░] 13 commits
+Friday    [████░░░░░░░░░░░] 4 commits
+Saturday  [█████████░░░░░░] 9 commits
+Sunday    [█████████████░░] 13 commits
+Monday    [███████████████] 15 commits
+Tuesday   [░░░░░░░░░░░░░░░] 0 commits
 
-Total: 4,028 contributions in last year
+Total: 4,030 contributions in last year
 ----------------------------------
 ```
 
