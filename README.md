@@ -33,7 +33,7 @@ Shell      [███░░░░░░░░░░░░░░░░░] 17.4%
 SCSS       [█░░░░░░░░░░░░░░░░░░░] 7.5%
 Astro      [█░░░░░░░░░░░░░░░░░░░] 7.3%
 HTML       [█░░░░░░░░░░░░░░░░░░░] 6.4%
-TypeScript [█░░░░░░░░░░░░░░░░░░░] 3.9%
+TypeScript [█░░░░░░░░░░░░░░░░░░░] 3.8%
 ----------------------------------
 
 $ aadnanmt-stats --commit
@@ -44,9 +44,9 @@ Friday    [████░░░░░░░░░░░] 4 commits
 Saturday  [█████████░░░░░░] 9 commits
 Sunday    [█████████████░░] 13 commits
 Monday    [███████████████] 15 commits
-Tuesday   [░░░░░░░░░░░░░░░] 0 commits
+Tuesday   [███░░░░░░░░░░░░] 3 commits
 
-Total: 4,030 contributions in last year
+Total: 4,033 contributions in last year
 ----------------------------------
 ```
 
